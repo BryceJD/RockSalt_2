@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{3C0FD183-6F75-4A77-AD18-1E4FBF72C67E}" SchemaVersion="123">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{3C0FD183-6F75-4A77-AD18-1E4FBF72C67E}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{3C0FD183-6F75-4A77-AD18-1E4FBF72C67E}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="MUS" ID="{93AD8351-1388-49DF-AB00-54D167B75D5B}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_MUS_INTRO" ID="{E6B576A6-84EE-4F9D-8727-CBED374E9C37}" WorkUnitID="{CE2FF329-F77B-408C-AFF3-A6BD04CD4F6A}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Pause_All" ID="{175F95E7-6933-4C45-B875-4C1936A49E40}" WorkUnitID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Resume_All" ID="{C2848BB4-E169-4B96-AE47-642A7E61E93F}" WorkUnitID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_SFX_OutdoorWind" ID="{43696240-379E-4024-B103-C5724E1D7ADB}" WorkUnitID="{4762DCB1-3E4A-49A2-9CCA-DE37CE018C2B}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_MUS_Atmos" ID="{75E7BCCD-42C9-481A-9845-49F7842E73CD}" WorkUnitID="{CE2FF329-F77B-408C-AFF3-A6BD04CD4F6A}"/>
+							<Position X="4" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>

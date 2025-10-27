@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{CE2FF329-F77B-408C-AFF3-A6BD04CD4F6A}" SchemaVersion="123" RootDocumentID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}" ParentDocumentID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}">
+	<Events>
+		<WorkUnit Name="Music" ID="{CE2FF329-F77B-408C-AFF3-A6BD04CD4F6A}" OwnerID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}" PersistMode="Nested">
+			<ChildrenList>
+				<Event Name="Play_MUS_INTRO" ID="{E6B576A6-84EE-4F9D-8727-CBED374E9C37}">
+					<ChildrenList>
+						<Action Name="" ID="{CE956309-4A0C-4E54-8C88-1378FD74E84E}" ShortID="645470887">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_INTROV1" ID="{66A58828-16BA-49F4-AA68-332EEF5D2E2C}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_Postintroloop" ID="{51E54C2F-54F0-43AB-A222-4B266C3C049D}">
+					<ChildrenList>
+						<Action Name="" ID="{CEEADA5E-AF7D-4CA2-8591-7F2F6E40CF94}" ShortID="1015753174">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_Postintroloop" ID="{372B7FB6-E596-4B15-BB46-317768592EC7}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_CabinEntry" ID="{8686EBE2-C38F-4C76-9503-76E649DD07C2}">
+					<ChildrenList>
+						<Action Name="" ID="{4F06D354-9B07-4348-A4D4-69ED87ADEBA8}" ShortID="52407246">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_CabinEntry" ID="{C0B3514C-3407-424D-A181-CD5459293E8A}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_Deadbodystinger" ID="{D0886EEA-9F86-4251-8C1C-2A8C0048F5CD}">
+					<ChildrenList>
+						<Action Name="" ID="{4234EBE1-F5B0-43F5-BCA0-078954098DF7}" ShortID="999458331">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_Deadbodystinger" ID="{DE43BD9B-5AC3-498E-A234-1A9F2882C22E}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_ClueStinger" ID="{780E0D60-E08E-4D06-B0A2-45F4746C4140}">
+					<ChildrenList>
+						<Action Name="" ID="{9B33F329-517D-42E1-A5AE-3AF3E772E530}" ShortID="73960722"/>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_DeputyEntersTension" ID="{A022A474-BE45-4F5F-94BF-4C2DD21C18DF}">
+					<ChildrenList>
+						<Action Name="" ID="{9E841F0A-2AF9-406E-97BA-3038D3147874}" ShortID="753721819"/>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_Ending1BackShotCue" ID="{A1CF9B1F-89BB-4FB2-AB25-7957590588EF}">
+					<ChildrenList>
+						<Action Name="" ID="{D3567A0A-69F6-4578-934B-A5359DA69DDD}" ShortID="173543463"/>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_Atmos" ID="{75E7BCCD-42C9-481A-9845-49F7842E73CD}">
+					<ChildrenList>
+						<Action Name="" ID="{EC4FE2D7-34B8-4A36-831F-25937523235C}" ShortID="714399242">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_Atmos" ID="{FCCF70AC-A647-4114-B13E-01A6893B9009}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

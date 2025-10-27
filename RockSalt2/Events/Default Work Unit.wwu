@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}" SchemaVersion="123">
 	<Events>
-		<WorkUnit Name="Default Work Unit" ID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}" PersistMode="Standalone">
+			<ChildrenList>
+				<WorkUnit Name="Music" ID="{CE2FF329-F77B-408C-AFF3-A6BD04CD4F6A}" PersistMode="Reference"/>
+				<Event Name="Pause_All" ID="{175F95E7-6933-4C45-B875-4C1936A49E40}">
+					<ChildrenList>
+						<Action Name="" ID="{D690BB03-8EA9-497D-A3A8-6B6C6B670292}" ShortID="902488590">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="8"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Resume_All" ID="{C2848BB4-E169-4B96-AE47-642A7E61E93F}">
+					<ChildrenList>
+						<Action Name="" ID="{4E2E959C-164D-4832-AD5C-A4C5DC1783EB}" ShortID="186763934">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="10"/>
+							</PropertyList>
+							<ReferenceList/>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<WorkUnit Name="SFX" ID="{4762DCB1-3E4A-49A2-9CCA-DE37CE018C2B}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
 	</Events>
 </WwiseDocument>
