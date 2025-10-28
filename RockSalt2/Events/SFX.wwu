@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{4762DCB1-3E4A-49A2-9CCA-DE37CE018C2B}" SchemaVersion="123" RootDocumentID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}" ParentDocumentID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}">
+	<Events>
+		<WorkUnit Name="SFX" ID="{4762DCB1-3E4A-49A2-9CCA-DE37CE018C2B}" OwnerID="{D42B1E1E-ED88-4BE6-A2D0-3DEA37AC6C13}" PersistMode="Nested">
+			<ChildrenList>
+				<Event Name="Play_SFX_IndoorWind" ID="{8EDB723E-49B9-4715-9410-A50C3FEC7A01}">
+					<ChildrenList>
+						<Action Name="" ID="{44B5AFFE-AD3C-4F2A-A8A0-43BD4EB98728}" ShortID="922087055"/>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SFX_OutdoorWind" ID="{43696240-379E-4024-B103-C5724E1D7ADB}">
+					<ChildrenList>
+						<Action Name="" ID="{B179B174-E921-404D-9B7B-5A07E089A642}" ShortID="348259590">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_OutdoorWind" ID="{12307149-A6BF-42BE-A955-D07E4555F7C0}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>
