@@ -1,0 +1,23 @@
+Event	ID	Name			Wwise Object Path	Notes
+	398383520	Play_MUS_INTRO			\Default Work Unit\Music\Play_MUS_INTRO	
+	637097950	Play_MUS_Ending1BackShotCue			\Default Work Unit\Music\Play_MUS_Ending1BackShotCue	
+	1212713998	Play_MUS_Deadbodystinger			\Default Work Unit\Music\Play_MUS_Deadbodystinger	
+	1368794360	Play_SFX_OutdoorWind			\Default Work Unit\SFX\Play_SFX_OutdoorWind	
+	2511842988	Play_MUS_Atmos			\Default Work Unit\Music\Play_MUS_Atmos	
+	2747789627	Play_MUS_CabinEntry			\Default Work Unit\Music\Play_MUS_CabinEntry	
+	2815388156	Play_MUS_DeputyEntersTension			\Default Work Unit\Music\Play_MUS_DeputyEntersTension	
+	3000151464	Play_MUS_Postintroloop			\Default Work Unit\Music\Play_MUS_Postintroloop	
+	3376805337	Play_MUS_ClueStinger			\Default Work Unit\Music\Play_MUS_ClueStinger	
+	3403732585	Play_SFX_IndoorWind			\Default Work Unit\SFX\Play_SFX_IndoorWind	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	115890645	MUS_Intro_zz_FullMix	D:\RockSalt_2\RockSalt2\.cache\6C\{6C8F47E2-BFE4-36EC-C387-FD6384566FDE}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_INTROV1\MUS_Intro_zz_FullMix		7409008
+	142072902	MUSC_CabinEntryV1_Mid	D:\RockSalt_2\RockSalt2\.cache\F5\{F51748C2-2F33-F20F-24BD-912079868DE4}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_CabinEntry\MUSC_CabinEntryV1_Mid		3528288
+	218539671	MUC_DeadbodyStinger	D:\RockSalt_2\RockSalt2\.cache\1D\{1D7BD383-241E-7973-AA7C-4E7BFCF6E6DC}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Deadbodystinger\MUC_DeadbodyStinger		1411408
+	231433632	MUS_LOW DRONES	D:\RockSalt_2\RockSalt2\.cache\3F\{3FFC1B54-D7DA-3FF5-948A-2C8AA1DBFF7A}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Atmos\MUS ATMOS2\MUS_LOW DRONES		6350608
+	378977529	MUSC_CabinEntryV1_high	D:\RockSalt_2\RockSalt2\.cache\A4\{A47897BA-4511-5D3B-3FF9-9F6B2E304C35}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_CabinEntry\MUSC_CabinEntryV1_high		3528288
+	589036811	SFX_OutdoorWind	D:\RockSalt_2\RockSalt2\.cache\39\{39A0A094-3194-61D7-5CFA-911B5E781EF8}.wem		\Interactive Music Hierarchy\Default Work Unit\SFX_OutdoorWind\SFX_OutdoorWind\SFX_OutdoorWind		14817760
+	639644903	MUS_Intro_bass	D:\RockSalt_2\RockSalt2\.cache\AD\{ADC6964B-A752-1A22-7E48-EE0F215FE466}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Atmos\MUS ATMOS\MUS_Intro_bass		7409008
+	643589252	MUS_Intro_bass	D:\RockSalt_2\RockSalt2\.cache\AD\{ADC6964B-A752-1A22-7E48-EE0F215FE466}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_Postintroloop\MUS_Postintroloop\MUS_Intro_bass		7409008
+	1058775059	MUSC_CabinEntryV1_Low	D:\RockSalt_2\RockSalt2\.cache\FF\{FF176873-1B89-5E3C-6481-D4296EC87E13}.wem		\Interactive Music Hierarchy\Default Work Unit\MUS_CabinEntry\MUSC_CabinEntryV1_Low		3528288
+

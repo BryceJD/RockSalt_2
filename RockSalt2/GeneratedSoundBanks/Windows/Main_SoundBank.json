@@ -1,0 +1,228 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "2228651116",
+    "Type": "User",
+    "GUID": "{E68A3191-2295-42F4-B8FC-FCBE1303837F}",
+    "Language": "SFX",
+    "Hash": "{929ACAF0-CE73-9424-62EB-0EF028AC7EE7}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main_SoundBank",
+    "ShortName": "Main_SoundBank",
+    "Path": "Main_SoundBank.bnk",
+    "Media": [
+     {
+      "Id": "115890645",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUS_INTROV1\\MUS_Intro_zz_FullMix.wav",
+      "CachePath": "6C/{6C8F47E2-BFE4-36EC-C387-FD6384566FDE}.wem"
+     },
+     {
+      "Id": "142072902",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUSC_CabinEntryV1_Mid.wav",
+      "CachePath": "F5/{F51748C2-2F33-F20F-24BD-912079868DE4}.wem"
+     },
+     {
+      "Id": "218539671",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUC_DeadbodyStinger.wav",
+      "CachePath": "1D/{1D7BD383-241E-7973-AA7C-4E7BFCF6E6DC}.wem"
+     },
+     {
+      "Id": "231433632",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUS_LOW DRONES.wav",
+      "CachePath": "3F/{3FFC1B54-D7DA-3FF5-948A-2C8AA1DBFF7A}.wem"
+     },
+     {
+      "Id": "378977529",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUSC_CabinEntryV1_high.wav",
+      "CachePath": "A4/{A47897BA-4511-5D3B-3FF9-9F6B2E304C35}.wem"
+     },
+     {
+      "Id": "589036811",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX_OutdoorWind.wav",
+      "CachePath": "39/{39A0A094-3194-61D7-5CFA-911B5E781EF8}.wem"
+     },
+     {
+      "Id": "639644903",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUS_INTROV1\\MUS_Intro_bass.wav",
+      "CachePath": "AD/{ADC6964B-A752-1A22-7E48-EE0F215FE466}.wem"
+     },
+     {
+      "Id": "643589252",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUS_Intro_bass.wav",
+      "CachePath": "AD/{ADC6964B-A752-1A22-7E48-EE0F215FE466}.wem"
+     },
+     {
+      "Id": "1058775059",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MUSC_CabinEntryV1_Low.wav",
+      "CachePath": "FF/{FF176873-1B89-5E3C-6481-D4296EC87E13}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2511842988",
+      "Name": "Play_MUS_Atmos",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_Atmos",
+      "GUID": "{75E7BCCD-42C9-481A-9845-49F7842E73CD}",
+      "DurationType": "OneShot",
+      "DurationMin": "78",
+      "DurationMax": "78",
+      "MediaRefs": [
+       {
+        "Id": "231433632"
+       },
+       {
+        "Id": "639644903"
+       }
+      ]
+     },
+     {
+      "Id": "2747789627",
+      "Name": "Play_MUS_CabinEntry",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_CabinEntry",
+      "GUID": "{8686EBE2-C38F-4C76-9503-76E649DD07C2}",
+      "DurationType": "OneShot",
+      "DurationMin": "20",
+      "DurationMax": "20",
+      "MediaRefs": [
+       {
+        "Id": "142072902"
+       },
+       {
+        "Id": "378977529"
+       },
+       {
+        "Id": "1058775059"
+       }
+      ]
+     },
+     {
+      "Id": "3376805337",
+      "Name": "Play_MUS_ClueStinger",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_ClueStinger",
+      "GUID": "{780E0D60-E08E-4D06-B0A2-45F4746C4140}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1212713998",
+      "Name": "Play_MUS_Deadbodystinger",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_Deadbodystinger",
+      "GUID": "{D0886EEA-9F86-4251-8C1C-2A8C0048F5CD}",
+      "DurationType": "OneShot",
+      "DurationMin": "8",
+      "DurationMax": "8",
+      "MediaRefs": [
+       {
+        "Id": "218539671"
+       }
+      ]
+     },
+     {
+      "Id": "2815388156",
+      "Name": "Play_MUS_DeputyEntersTension",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_DeputyEntersTension",
+      "GUID": "{A022A474-BE45-4F5F-94BF-4C2DD21C18DF}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "637097950",
+      "Name": "Play_MUS_Ending1BackShotCue",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_Ending1BackShotCue",
+      "GUID": "{A1CF9B1F-89BB-4FB2-AB25-7957590588EF}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "398383520",
+      "Name": "Play_MUS_INTRO",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_INTRO",
+      "GUID": "{E6B576A6-84EE-4F9D-8727-CBED374E9C37}",
+      "DurationType": "OneShot",
+      "DurationMin": "42",
+      "DurationMax": "42",
+      "MediaRefs": [
+       {
+        "Id": "115890645"
+       }
+      ]
+     },
+     {
+      "Id": "3000151464",
+      "Name": "Play_MUS_Postintroloop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Music\\Play_MUS_Postintroloop",
+      "GUID": "{51E54C2F-54F0-43AB-A222-4B266C3C049D}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "643589252"
+       }
+      ]
+     },
+     {
+      "Id": "3403732585",
+      "Name": "Play_SFX_IndoorWind",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_SFX_IndoorWind",
+      "GUID": "{8EDB723E-49B9-4715-9410-A50C3FEC7A01}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "1368794360",
+      "Name": "Play_SFX_OutdoorWind",
+      "ObjectPath": "\\Events\\Default Work Unit\\SFX\\Play_SFX_OutdoorWind",
+      "GUID": "{43696240-379E-4024-B103-C5724E1D7ADB}",
+      "DurationType": "OneShot",
+      "DurationMin": "84",
+      "DurationMax": "84",
+      "MediaRefs": [
+       {
+        "Id": "589036811"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{95258485-CB90-025C-BCE4-CD9B12FAD9B6}"
+ }
+}
