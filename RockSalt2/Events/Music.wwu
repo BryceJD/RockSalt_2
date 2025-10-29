@@ -73,6 +73,28 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_MUS_DeputyEntersTensionWalkingVersion" ID="{EFDB7886-21FE-426E-B651-D15EDD900EDF}">
+					<ChildrenList>
+						<Action Name="" ID="{857ED5FE-1B97-4560-8598-B5859A84991E}" ShortID="46936354">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_DeputyEntersTensionWalkingVersion" ID="{17850C29-DCC1-450F-9912-29692A8913FA}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_MUS_Ending2YouWin" ID="{5B641DCE-D31B-4DC7-AB7C-0A22F0EAC963}">
+					<ChildrenList>
+						<Action Name="" ID="{1020C6D3-0A3B-45C7-930A-45998B3B54DD}" ShortID="990778183">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MUS_Ending2YouWin" ID="{1BDB2F4C-79E5-486C-9CD1-4780A1963738}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

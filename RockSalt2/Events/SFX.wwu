@@ -19,6 +19,50 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Play_SFX_FootstepsOutdoorsSLW40Second" ID="{D87182A5-1B99-4414-B08B-161CC1CB45FC}">
+					<ChildrenList>
+						<Action Name="" ID="{B7EFC4D9-8E3A-4566-A656-EDDA22172BC7}" ShortID="994019939">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_FootstepsOutdoorsSLW40Second" ID="{67E39B82-BFF1-4D71-811B-E41AE6E984DE}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SFX_FootstepsOutdoors40Second" ID="{509ECB4C-B091-44AA-84F3-299036D68878}">
+					<ChildrenList>
+						<Action Name="" ID="{6A3CDC83-1EBA-4A3A-AA90-DBA763423F6A}" ShortID="878324656">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_FootstepsOutdoors40Second" ID="{12F1B76D-773F-4D6E-BDF4-4F3FAFCF6F81}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SFX_Footstep_Indoor40SecondWithCreaking" ID="{ACBBB35F-1F79-45A3-BEFA-5740D108D4E4}">
+					<ChildrenList>
+						<Action Name="" ID="{55C4B6A7-4164-48BE-AD99-A4C19515C15B}" ShortID="379315966">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Footstep_Indoor40SecondWithCreaking" ID="{E2B1B04A-9CC4-46B8-A368-F984C2A37434}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_SFX_Footstep_IndoorSLW40SecondWithCreaking" ID="{E0E85651-F942-461A-97F0-068C8A67F958}">
+					<ChildrenList>
+						<Action Name="" ID="{56AB57FB-6DE7-463F-A82F-9F0257FCE818}" ShortID="585755342">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SFX_Footstep_IndoorSLW40SecondWithCreaking" ID="{F9045E56-FCE0-455E-A2CF-DCF0F0CF0188}" WorkUnitID="{DEF85DD5-B677-478A-8204-4372F8D90915}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
